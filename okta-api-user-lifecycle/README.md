@@ -50,5 +50,11 @@ In real IAM work, accounts are rarely created one at a time by hand. I wanted to
 - `sample-users.csv`: the test user data, with passwords removed
 - `screenshots/`: screenshots with the org URL and emails blurred
 
+## Resources
+- [Okta: Set up Okta for OAuth API access](https://developer.okta.com/docs/guides/set-up-oauth-api/main/)
+- [Okta: Test the REST APIs with Postman](https://developer.okta.com/docs/reference/rest/)
+- [Okta: Monitor and troubleshoot rate limits](https://developer.okta.com/docs/reference/rl2-monitor/)
+- [Okta: Implement OAuth for Okta with a service app](https://developer.okta.com/docs/guides/implement-oauth-for-okta-serviceapp/main/) (the approach I'd use in production)
+
 ## Next
 These users are the starting point for my Okta joiner, mover, leaver project, where group rules assign apps by department. The 6 Staged users will be useful for testing pre-hire accounts.
